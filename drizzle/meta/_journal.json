@@ -1,0 +1,41 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1796441749839,
+      "tag": "0001_initial",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1796441749839,
+      "tag": "0002_marketplace_tables",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1796442326146,
+      "tag": "0003_add_book_details_formats_and_top_sellers",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "6",
+      "when": 1796443796104,
+      "tag": "0004_add_addresses_shipping_and_inr_conversion",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "6",
+      "when": 1796444301859,
+      "tag": "0005_add_payment_methods_and_external_store_orders",
+      "breakpoints": true
+    }
+  ]
+}

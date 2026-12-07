@@ -1,0 +1,77 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Public+Sans:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss";
+@import "tailwindcss-safe-area";
+
+@theme {
+  --text-xs: 12px;
+  --text-xs--line-height: 16px;
+  --text-sm: 14px;
+  --text-sm--line-height: 20px;
+  --text-base: 16px;
+  --text-base--line-height: 24px;
+  --text-lg: 18px;
+  --text-lg--line-height: 28px;
+  --text-xl: 20px;
+  --text-xl--line-height: 28px;
+  --text-2xl: 24px;
+  --text-2xl--line-height: 32px;
+  --text-3xl: 30px;
+  --text-3xl--line-height: 36px;
+  --text-4xl: 36px;
+  --text-4xl--line-height: 40px;
+  --text-5xl: 48px;
+  --text-5xl--line-height: 52px;
+  --font-serif-display: "DM Serif Display", Georgia, "Times New Roman", serif;
+  --font-sans-ui: "Public Sans", system-ui, -apple-system, sans-serif;
+}
+
+:root {
+  color-scheme: light;
+  --bg: #faf5ea;
+  --surface: #fffdf6;
+  --surface-alt: #f3ecda;
+  --text: #22301f;
+  --dim: #68735f;
+  --border: #e2d9c3;
+  --accent: #1e4634;
+  --accent-ink: #ffffff;
+  --amber: #e9a13b;
+  --coral: #e4572e;
+  --radius: 14px;
+  --space-surface: var(--surface);
+  --space-surface-alt: var(--surface-alt);
+  --space-muted: var(--dim);
+  --space-border: var(--border);
+  --space-accent: var(--accent);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --bg: #131a14;
+    --surface: #1c261d;
+    --surface-alt: #263325;
+    --text: #f0ead8;
+    --dim: #a8b39e;
+    --border: #35452f;
+    --accent: #7fc79b;
+    --accent-ink: #10241a;
+    --amber: #e9a13b;
+    --coral: #ff7a52;
+  }
+}
+
+body {
+  font-family: var(--font-sans-ui);
+}
+
+.font-display {
+  font-family: var(--font-serif-display);
+}
+
+/* Phone tap targets: at least 32px tall. */
+@layer base {
+  button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) {
+    min-height: 2rem;
+  }
+}
